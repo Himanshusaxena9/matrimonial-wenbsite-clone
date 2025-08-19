@@ -1,0 +1,108 @@
+.lgbtn{
+    background-color:rgba(206,19,119,255);
+    color: white;
+    border: none;
+    width: 100px;
+    height: 40px;
+    font-weight: bold;
+   
+    
+}
+.lgbtn:hover{
+    height: 35px;
+}
+.mainlg{
+    height: 700px;
+    width: 100%;
+    border: 1px solid white;
+    background-image: url(../images/rock\ sitting\ couple.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+
+}
+.form{
+    height: 250px;
+    width: 90%;
+   background-color: white;
+   margin: 250px auto;
+   border-radius: 5px;
+   opacity: 0.7;
+}
+.btn2{
+    background-color: rgb(222, 11, 145);
+    color: white;
+    border: 1px solid pink;
+    
+    width: 100%;
+    height: 50px;
+}
+.mainlg input,
+.mainlg select {
+    background-color: rgb(255, 255, 255) !important;
+    color: black !important;
+    border: 1px solid #108fba !important;
+    
+}
+.btn2:hover{
+    background-color: rgb(13, 122, 185);
+    transform: scale(1.1);
+}
+p{
+    color: grey;
+}
+i{
+    font-size: 75px;
+}
+.pp{
+    height: 400px;
+    width: 100%;
+    border: 1px solid white;
+         background: linear-gradient( to right,rgba(43, 2, 2, 0.5)),url(../images/standing\ couple.jpg);
+         background-position: center;
+         background-attachment: fixed;
+    
+}
+.btn3{
+    height:50px ;
+    width: 80%;
+    border-radius: 10px;
+    background-color: rgb(222, 11, 145);
+    border-color: rgb(222, 11, 145) ;
+    color: white;
+    font-size: 18px;
+
+}
+.card h5{
+    color: rgb(222, 11, 145);
+    font-size: 17px;
+}
+.card{
+    border: none;
+}
+.foot{
+    background-color: rgba(57,45,72,255);
+}
+.footbtn{
+    height: 40px;
+    width: 60%;
+    background-color:  rgb(222, 11, 145);
+    border-radius: 5px;
+    color: white;
+    border-color: rgb(222, 11, 145) ;
+
+}
+.ul2 li a{
+    text-decoration: none;
+    color: white;   
+
+}
+.ul2 li a:hover{
+   
+    color: red;  
+}
+.i{
+    font-size: 15px;
+    color: red;
+}
+    
